@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harry Potter — Characters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <!-- Кнопка возврата (видна только в режиме Liked ones) -->
+      <button id="back-btn" class="back-link" type="button" hidden>
+        &larr; Back To All
+      </button>
+
+      <h1 id="page-title" class="page-title">Harry Potter</h1>
+      <p id="page-subtitle" class="page-subtitle">
+        View all characters from the Harry Potter universe.
+      </p>
+
+      <!-- Панель фильтров (видна на главной) -->
+      <div id="controls" class="controls">
+        <label class="control-group control-name">
+          <span class="control-label">Name</span>
+          <input
+            id="search-input"
+            class="control-input"
+            type="search"
+            placeholder="Hermione"
+            autocomplete="off"
+          >
+        </label>
+
+        <label class="control-group control-school">
+          <span class="control-label">School</span>
+          <select id="house-select" class="control-input control-select">
+            <option value="">Choose one</option>
+            <option value="Gryffindor">Gryffindor (Гриффиндор)</option>
+            <option value="Slytherin">Slytherin (Слизерин)</option>
+            <option value="Ravenclaw">Ravenclaw (Когтевран)</option>
+            <option value="Hufflepuff">Hufflepuff (Пуффендуй)</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <p id="status-text" class="status-text" aria-live="polite"></p>
+      <div id="cards-grid" class="cards-grid"></div>
+
+      <p id="empty-state" class="empty-state" hidden></p>
+    </div>
+  </main>
+
+  <!-- Плавающая кнопка Show Liked -->
+  <button id="show-liked-btn" class="floating-liked-btn" type="button">
+    <span class="heart-icon filled" aria-hidden="true">&#10084;</span>
+    <span>Show Liked</span>
+    <span id="liked-count" class="liked-count" hidden>0</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
